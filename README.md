@@ -1,7 +1,6 @@
 <div align="center">
 
 ### 👋 Salom, men Muhammadamin
-**CEO AdsFlow.uz**
 **Python Backend Developer · Data Analyst · Toshkent** 🇺🇿
 
 Backend tizimlarini quraman va ma'lumotlardan ma'no chiqaraman.
